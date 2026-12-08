@@ -1,12 +1,27 @@
-# PCU Community
+# Dolphub
 
-A public portfolio page at `/u/<handle>` for every PCU tech student. See [docs/PLAN.md](docs/PLAN.md) for the plan and [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) for the decisions.
+**One link for every project you've built.**
+
+Dolphub gives PCU IT, Computer Science, and Computer Engineering students a public portfolio page. Students share the page with classmates, employers, and collaborators.
+
+![The Dolphub home page: "One link for every project you've built", with Create your page and Log in buttons](docs/screenshots/home.png)
+
+**Live site:** https://dolphub.tech
+
+## Features
+
+- A public page for each student at `/u/<handle>`, with projects, screenshots, demo links, and the contact details the student chooses to share.
+- Sign-in with a PCU email address and a magic link. No password.
+- Project stars. The landing page highlights the projects with the most stars.
+- Admin screens for managing the site.
 
 ## Stack
 
 Next.js, TypeScript and Tailwind on Vercel. Neon Postgres through Drizzle ORM. Images in Cloudflare R2.
 
-## Run locally, no accounts needed
+Read [docs/PLAN.md](docs/PLAN.md) for the plan and [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) for the decisions. Read [docs/BACKEND.md](docs/BACKEND.md) for the backend services.
+
+## Quickstart: run locally, no accounts needed
 
 ```bash
 npm install
